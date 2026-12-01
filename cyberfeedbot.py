@@ -15,6 +15,7 @@ rss_feeds = [
     "https://msrc.microsoft.com/blog/categories/microsoft-threat-hunting/feed",
     "https://www.infostealers.com/info-stealers-reports/feed",
     "https://www.infostealers.com/learn-info-stealers/feed",
+    "https://darkradar.com/feed/reports.xml",
     "https://www.infostealers.com/info-stealers-techniques/feed"
 
 
